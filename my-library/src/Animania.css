@@ -1,0 +1,36 @@
+@keyframes R2L {
+    from{
+        transform:translateX(10%);
+    }
+
+    to{
+        transform:translateX(-90%);
+    }
+}
+
+@keyframes L2R {
+    from{
+        transform:translateX(-90%);
+    }
+
+    to{
+        transform:translateX(10%);
+    }
+}
+
+@keyframes glitchFit{
+    0%{
+        filter: drop-shadow(0px 0px 5px  #4444dd) drop-shadow(0px 0px 5px rgb(160 0 210)) drop-shadow(0px 0px 5px crimson);
+    }
+    25%{
+        filter: drop-shadow(13px 7px 13px  #4444dd) drop-shadow(-13px -7px 7px rgb(160 0 210)) drop-shadow(13px -7px 10px crimson);
+        color: #4444dd;
+    }
+    50%{
+        filter: drop-shadow(-13px 7px 7px  #4444dd) drop-shadow(13px -7px 10px rgb(160 0 210)) drop-shadow(-13px -7px 13px crimson);
+        color: crimson;
+    }
+    100%{
+        filter: drop-shadow(0px 0px 5px  #4444dd) drop-shadow(0px 0px 5px rgb(160 0 210)) drop-shadow(0px 0px 5px crimson);
+    }
+}

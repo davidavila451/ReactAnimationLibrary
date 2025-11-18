@@ -1,0 +1,28 @@
+.carouselItem{
+    margin: 0 10px;
+    padding: 0;
+    display: inline;
+}
+
+.carouselBox{
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+    align-items: center;
+}
+
+.StaticCarouselItemBox{
+    overflow:hidden;
+    width: auto;
+}
+
+.LinearCarouselItemBox{
+    overflow:hidden;
+    width: 350px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.fa-chevron-left, .fa-chevron-right{
+    cursor: pointer;
+}

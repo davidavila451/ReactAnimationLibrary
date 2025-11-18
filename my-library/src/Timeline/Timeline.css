@@ -1,0 +1,103 @@
+.TimelineBlips{
+    border-bottom:1px solid white;
+}
+
+.daLine{
+    border-bottom:1px solid white;
+    width: 100%;
+    position: absolute;
+}
+
+
+.TimelineBox{
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    width: 100%;
+}
+
+.timeline{
+    position: relative;
+    /*top:-11px; /*Fix This*/
+    /*transform:translateX(45vw);*/
+}
+
+.timelineContent{
+    border-top:2px solid white;
+    overflow-x:clip;
+    width: 100%
+}
+
+.timelineCard{
+    width: 580px;
+}
+
+.timelineCards{
+    display: flex;
+    transform: translateX(40%);
+}
+
+.timelineCardContainer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.arrows{
+    margin-bottom: 30px;
+    width:fit-content;
+}
+.cardYear h3{
+    font-size:10rem;
+    color: white;
+    opacity:60%;
+    font-family: 'Lexend',Helvetica,Arial,Lucida,sans-serif;
+    word-break: break-word;
+    margin: 0;
+}
+.blip{
+    color:white;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    margin-top:-10px;
+    width: 100%;
+    cursor: pointer;
+}
+.bottomCircle{
+    background-color: #282c34;
+}
+.blipContainer{
+    display: flex;
+    transform: translateX(40%);
+}
+.prevCard, .nextCard{
+    background:none;
+    border:none;
+    padding:0 15px;
+    grid-row: 3;
+    color: white;
+}
+.prevCard:hover, .nextCard:hover{
+    cursor:pointer;
+}
+.cardCopy h2, .cardCopy p{
+    padding-bottom:1.5rem !important;
+}
+.show{
+    opacity:1 !important;
+    transition-duration:0.5s;
+}
+
+@media screen and (max-width: 980px){
+    .cardYear h3{
+        width:101%;
+        word-wrap: break-word;
+        font-size: 7rem;
+    }
+    .timelineCardContainer{
+        grid-template-rows: 2fr auto;
+        padding-bottom: 20px;
+        align-items: stretch;
+    }
+}

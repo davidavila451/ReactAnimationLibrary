@@ -1,0 +1,50 @@
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7N3WTDN4W8"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17500342658"></script>
+<script>
+  	window.dataLayer = window.dataLayer || [];
+  	function gtag(){dataLayer.push(arguments);}
+	
+  	gtag('js', new Date());
+	
+  	gtag('config', 'G-7N3WTDN4W8');
+	gtag('config', 'AW-17500342658');
+	/***************************/
+    /*** Custom Code Section ***/
+    /***************************/
+    //Add an event listener that listens for any clicks on the current page
+  	document.addEventListener("click", function(e){
+      	const target = e.target;
+
+      	let type = null;
+      	let label = null;
+
+        //Get whatever was clicked on and considered a link
+      	const link = target.closest("a");
+		const button = target.closest(".gtagTrackingClass");
+
+      	
+
+        //If the link is a phone number link then set the event type to phoneNumber_click and the label to the phone number
+        if (link && link.getAttribute("href")?.startsWith("tel")) {
+      		type = "phoneNumber_click";
+      		label = link.innerText || link.getAttribute("href") || "Empty link";
+    	}else if (button) {
+      		type = "tracked_click";
+      		label = button.innerText || target.innerText || button.getAttribute("aria-label") || button.classList ||"Unnamed Button";
+    	}
+
+        //If the event type and event label are filled in, return the event to google analytics for tracking
+      	if (type && label) {
+        	gtag("event", type, {
+				'send_to': 'G-7N3WTDN4W8',
+          		event_category: "interaction",
+          		event_label: label,
+          		page_path: window.location.pathname,
+        	});
+      	}
+    });
+    /***************************/
+    /***************************/
+    /***************************/
+</script>
